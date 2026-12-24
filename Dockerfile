@@ -10,7 +10,7 @@
 ############################ build stage (discarded) ############################
 # Runs on the build machine's native platform: the jar is platform-independent, so there is no slow
 # emulation for the Maven build. Only the runtime stage targets linux/amd64.
-FROM --platform=$BUILDPLATFORM maven:3.10.0-eclipse-temurin-21-noble@sha256:be0d4ea47a9844740bd691de7af8c1e51e861bb7284068e055f383da5c6ccdb7 AS build
+FROM --platform=$BUILDPLATFORM maven:3.10.2-eclipse-temurin-25-noble@sha256:db9554e1ea4a75d085d4bd2b66ea3d637cdf71c964823a1302d18b21bd60a558 AS build
 WORKDIR /workspace
 
 # Official Maven image at the same version mvnw pins locally and in CI (3.10.0), so no wrapper download
